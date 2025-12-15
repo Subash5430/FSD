@@ -1,0 +1,12 @@
+{
+  "name": "library-mongo",
+  "version": "1.0.0",
+  "description": "MongoDB Atlas library example",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.7.0"
+  }
+}
